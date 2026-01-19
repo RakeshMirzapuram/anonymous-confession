@@ -4,17 +4,18 @@ function Profile() {
   const [posts, setPosts] = useState([]);
   const [page, setPage] = useState(0);
 
-  const userId = localStorage.getItem("userid");
-
-  const loadUserPosts = async () => {
-    const res = await fetch(
-      `http://localhost:9090/api/post/user/${userId}?page=${page}&size=10`
-    );
-    const data = await res.json();
-    setPosts(prev => [...prev, ...data.content]); // SAME AS HOME
-  };
-
   useEffect(() => {
+    const loadUserPosts = async () => {
+      const userId = localStorage.getItem("userid");
+
+      const res = await fetch(
+        `http://localhost:9090/api/post/user/${userId}?page=${page}&size=10`
+      );
+      const data = await res.json();
+
+      setPosts(prev => [...prev, ...data.content]);
+    };
+
     loadUserPosts();
   }, [page]);
 
@@ -33,7 +34,7 @@ function Profile() {
 
       <button
         className="btn btn-primary"
-        onClick={() => setPage(page + 1)}
+        onClick={() => setPage(prev => prev + 1)}
       >
         Load More
       </button>

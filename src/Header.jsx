@@ -5,7 +5,7 @@ function Header({ user }) {
   return (
     <nav className="navbar navbar-expand-lg bg-body-tertiary">
       <div className="container-fluid">
-        <a className="navbar-brand" href="#">🎓Confession</a>
+        <a className="navbar-brand" href="/">🎓Confession</a>
 
         <button
           className="navbar-toggler"
