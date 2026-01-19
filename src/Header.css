@@ -1,0 +1,35 @@
+/* Background color */
+.navbar {
+  background-color: #2c3e50 !important; /* dark blue-gray */
+}
+
+/* Brand / Logo */
+.navbar-brand {
+  color: #f1c40f !important; /* yellow color */
+  font-size: 1.5rem;
+}
+.navbar-brand:hover {
+  color: #f39c12 !important;
+}
+
+/* Navbar links */
+.nav-link {
+  color: #ecf0f1 !important; /* light gray */
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: #1abc9c !important; /* teal hover effect */
+}
+
+/* Search button */
+.btn-outline-success {
+  color: #1abc9c;
+  border-color: #1abc9c;
+}
+.btn-outline-success:hover {
+  background-color: #1abc9c;
+  color: white;
+}
+.nav-item{
+  padding: 0px 20px;
+}
